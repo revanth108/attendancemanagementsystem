@@ -1,0 +1,26 @@
+body {
+    background-color: lightblue;
+}
+.login-container,
+.register-container {
+    width: 300px;
+    margin: auto;
+    text-align: center;
+}
+.login-heading,
+.register-heading{
+    text-align: center;
+}
+.login-button {
+    background-color: blue;
+    color: white;
+    width: 50px;
+    height: 25px;
+    border-radius: 5px;
+}
+button:hover {
+    background-color: red;
+}
+input {
+    margin: 10px;
+}
